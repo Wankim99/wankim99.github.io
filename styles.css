@@ -101,6 +101,10 @@ h1, h2, h3, h4, p { margin: 0; }
 .conference-gallery img { display: block; width: 100%; height: auto; border-radius: .32rem; }
 .conference-gallery figcaption { margin-top: .32rem; color: var(--muted); font-size: .78rem; line-height: 1.35; }
 
+@media (width > 44rem) {
+  .conference-gallery figure:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: min(100%, 28.5rem); }
+}
+
 .award-entry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 33%); align-items: start; gap: 1.45rem 3rem; margin-top: 1.45rem; }
 .award-entry h3 { margin-block: .24rem .54rem; font: 500 clamp(1.7rem, 4vw, 2.2rem)/1.12 var(--serif); letter-spacing: -.025em; }
 .award-meta { color: var(--accent); font-size: .87rem; font-weight: 650; }
