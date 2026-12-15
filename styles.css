@@ -96,7 +96,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .quartile { padding: .03rem .38rem; border: 1px solid var(--line); border-radius: .24rem; color: var(--ink); font-size: .77rem; font-weight: 730; line-height: 1.48; }
 .quartile-q1 { border-color: var(--accent); background: var(--accent); color: var(--white); }
 
-.conference-gallery { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(.65rem, 2vw, 1rem); max-width: 37rem; margin: 1.55rem auto 0; }
+.conference-gallery { display: grid; grid-template-columns: minmax(0, 69fr) minmax(0, 100fr); gap: clamp(.75rem, 2vw, 1.25rem); max-width: 60rem; margin: 1.55rem auto 0; }
 .conference-gallery figure { min-width: 0; margin: 0; }
 .conference-gallery img { display: block; width: 100%; height: auto; border-radius: .32rem; }
 .conference-gallery figcaption { margin-top: .32rem; color: var(--muted); font-size: .78rem; line-height: 1.35; }
@@ -123,6 +123,7 @@ h1, h2, h3, h4, p { margin: 0; }
   .profile-actions a { width: 2.2rem; height: 2.2rem; font-size: .78rem; }
   .metrics-grid { grid-template-columns: 1fr; }
   .paper { grid-template-columns: minmax(2.7rem, auto) minmax(0, 1fr); gap: .65rem; }
+  .conference-gallery { grid-template-columns: minmax(0, 1fr); max-width: 32rem; }
   .award-entry { grid-template-columns: 1fr; }
 }
 
