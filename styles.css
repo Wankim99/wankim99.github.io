@@ -76,7 +76,6 @@ h1, h2, h3, h4, p { margin: 0; }
 .publication-group + .publication-group { margin-top: 2.25rem; }
 .publication-group h3 { font: 500 clamp(1.8rem, 4vw, 2.27rem)/1.12 var(--serif); letter-spacing: -.036em; }
 .publication-group h4 { color: var(--accent); margin-block: 1.15rem .45rem; font-size: .96rem; }
-.publication-count { margin-inline-start: .25rem; color: var(--muted); font: 600 .84rem/1 var(--sans); letter-spacing: 0; font-variant-numeric: tabular-nums; }
 .publication-group .papers + h4 { margin-top: 1.55rem; }
 .metrics-note { margin: .45rem 0 .95rem; color: var(--muted); font-size: .85rem; }
 .papers { list-style: none; padding: 0; margin: .45rem 0 0; }
