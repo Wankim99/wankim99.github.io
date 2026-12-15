@@ -76,6 +76,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .publication-group + .publication-group { margin-top: 2.25rem; }
 .publication-group h3 { font: 500 clamp(1.8rem, 4vw, 2.27rem)/1.12 var(--serif); letter-spacing: -.036em; }
 .publication-group h4 { color: var(--accent); margin-block: 1.15rem .45rem; font-size: .96rem; }
+.publication-count { margin-inline-start: .25rem; color: var(--muted); font: 600 .84rem/1 var(--sans); letter-spacing: 0; font-variant-numeric: tabular-nums; }
 .publication-group .papers + h4 { margin-top: 1.55rem; }
 .metrics-note { margin: .45rem 0 .95rem; color: var(--muted); font-size: .85rem; }
 .papers { list-style: none; padding: 0; margin: .45rem 0 0; }
@@ -94,6 +95,11 @@ h1, h2, h3, h4, p { margin: 0; }
 .impact-factor { color: var(--accent); font-size: .94rem; font-weight: 780; }
 .quartile { padding: .03rem .38rem; border: 1px solid var(--line); border-radius: .24rem; color: var(--ink); font-size: .77rem; font-weight: 730; line-height: 1.48; }
 .quartile-q1 { border-color: var(--accent); background: var(--accent); color: var(--white); }
+
+.conference-gallery { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(.65rem, 2vw, 1rem); max-width: 37rem; margin: 1.55rem auto 0; }
+.conference-gallery figure { min-width: 0; margin: 0; }
+.conference-gallery img { display: block; width: 100%; height: auto; border-radius: .32rem; }
+.conference-gallery figcaption { margin-top: .32rem; color: var(--muted); font-size: .78rem; line-height: 1.35; }
 
 .award-entry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 33%); align-items: start; gap: 1.45rem 3rem; margin-top: 1.45rem; }
 .award-entry h3 { margin-block: .24rem .54rem; font: 500 clamp(1.7rem, 4vw, 2.2rem)/1.12 var(--serif); letter-spacing: -.025em; }
