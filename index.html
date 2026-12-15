@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#ffffff">
   <title>Wan Kim | Power Electronics at KENTECH</title>
   <link rel="icon" href="wan-kim.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -17,6 +17,7 @@
       <a class="wordmark" href="#about">Wan Kim</a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
+          <a href="#selected-research">Research</a>
         <a href="#research">Metrics</a>
         <a href="#publications">Publications</a>
         <a href="wan-kim-cv.pdf" aria-label="Curriculum vitae (PDF)">CV ↗</a>
@@ -47,6 +48,45 @@
           <a href="https://www.linkedin.com/in/wan-kim-ab78783a6/" aria-label="LinkedIn profile" title="LinkedIn"><span class="linkedin-mark" aria-hidden="true">in</span></a>
           <a href="wan-kim-cv.pdf" aria-label="Curriculum vitae (PDF)" title="CV (PDF)">CV</a>
         </nav>
+      </div>
+    </section>
+
+    <section class="section" id="selected-research" aria-labelledby="selected-research-heading">
+      <h2 id="selected-research-heading">Selected Research</h2>
+      <div class="research-grid">
+        <article class="research-card">
+          <h3>On-Device AI for UPS Fault Localization</h3>
+          <figure class="research-figure">
+            <a class="research-image-link" href="research-ups.png" target="_blank" rel="noopener" aria-label="Open full-size figure for On-Device AI for UPS Fault Localization in a new tab">
+              <img src="research-ups.png" width="1291" height="773" loading="lazy" decoding="async" alt="Online UPS topology showing bypass and double-conversion modes and four current-sensing points">
+            </a>
+            <figcaption>UPS topology and sensor locations<br><a href="#paper-10.1109/TPEL.2026.3750277">Fig. 1</a> · Author figure · © 2026 IEEE</figcaption>
+          </figure>
+          <p class="research-summary">An FPGA runs a 1D CNN to detect and localize faults from four residual-current measurements on a 100 kW UPS prototype.</p>
+          <p class="research-paper"><a href="https://doi.org/10.1109/TPEL.2026.3750277" aria-label="Read Residual Current Detection and Fault Localization in UPS Systems with On-Device AI">IEEE Transactions on Power Electronics ↗</a> · 2026 · First author</p>
+        </article>
+        <article class="research-card">
+          <h3>Slew-Rate Control for DC Arc Protection</h3>
+          <figure class="research-figure">
+            <a class="research-image-link" href="research-arc-slew.png" target="_blank" rel="noopener" aria-label="Open full-size figure for Slew-Rate Control for DC Arc Protection in a new tab">
+              <img src="research-arc-slew.png" width="1540" height="846" loading="lazy" decoding="async" alt="PV panels, DC-to-DC converters, and a grid-connected inverter with possible DC series arc fault locations marked">
+            </a>
+            <figcaption>Arc fault locations in PV systems<br><a href="#paper-10.1109/JESTPE.2025.3646957">Fig. 1</a> · Author figure · © 2025 IEEE</figcaption>
+          </figure>
+          <p class="research-summary">Power-modulation slew rates are selected from system impedance to extinguish DC series arcs while limiting reignition and overvoltage.</p>
+          <p class="research-paper"><a href="https://doi.org/10.1109/JESTPE.2025.3646957" aria-label="Read Optimal Slew Rate Design of Power Modulation for DC Series Arc Fault Detection and Extinguishing">IEEE Journal of Emerging and Selected Topics in Power Electronics ↗</a> · 2026 · First author</p>
+        </article>
+        <article class="research-card">
+          <h3>Low-Loss DC Arc Protection for PV</h3>
+          <figure class="research-figure">
+            <a class="research-image-link" href="research-pv-modulation.png" target="_blank" rel="noopener" aria-label="Open full-size figure for Low-Loss DC Arc Protection for PV in a new tab">
+              <img src="research-pv-modulation.png" width="1767" height="1139" loading="lazy" decoding="async" alt="Input-voltage, current, and duty-cycle waveforms distinguishing an irradiance drop from a DC arc fault in a PV system">
+            </a>
+            <figcaption>Conventional response to a voltage drop<br><a href="#paper-10.1109/ACCESS.2025.3581785">Extracted from Fig. 5</a> · © 2025 Wan Kim and Hwa-Pyeong Park · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+          <p class="research-summary">Power-level modulation detects and extinguishes DC series arcs while limiting unnecessary power loss during normal irradiance changes.</p>
+          <p class="research-paper"><a href="https://doi.org/10.1109/ACCESS.2025.3581785" aria-label="Read Design Methodology of Power-Level Modulation for PV Power Loss Minimization and DC Series Arc Fault Detection and Extinguishing">IEEE Access ↗</a> · 2025 · First author</p>
+        </article>
       </div>
     </section>
 
@@ -87,7 +127,7 @@
         <h3>International Journals (12)</h3>
         <h4>First Author (3)</h4>
         <ul class="papers" aria-label="First-author international journal papers" role="list">
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/TPEL.2026.3750277">
         <time class="paper-year" datetime="2026">2026</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11775129">Residual Current Detection and Fault Localization in UPS Systems with On-Device AI</a>
@@ -98,7 +138,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/JESTPE.2025.3646957">
         <time class="paper-year" datetime="2026">2026</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11309709">Optimal Slew Rate Design of Power Modulation for DC Series Arc Fault Detection and Extinguishing</a>
@@ -109,7 +149,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/ACCESS.2025.3581785">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11045388">Design Methodology of Power-Level Modulation for PV Power Loss Minimization and DC Series Arc Fault Detection and Extinguishing</a>
@@ -123,7 +163,7 @@
     </ul>
         <h4>Co-Author (9)</h4>
         <ul class="papers" aria-label="Co-authored international journal papers" role="list">
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/TIE.2026.3711476">
         <time class="paper-year" datetime="2026">2026</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11611906">Residual Current Detection in TN-C-S Grounded Non-Isolated UPS Systems With Coordination of Current Information</a>
@@ -134,7 +174,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/ACCESS.2026.3676370">
         <time class="paper-year" datetime="2026">2026</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11449159">Enhanced DC Series Arc-Fault Detection in LVDC Systems With Capacitor-Assisted Impedance Shaping</a>
@@ -145,7 +185,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/TIE.2025.3610773">
         <time class="paper-year" datetime="2026">2026</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11231036">Coordination of Time-Frequency Domain Analysis and Current Modulation Algorithm for Series Arc Fault Detection and Extinguishing</a>
@@ -156,7 +196,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/TPEL.2025.3560581">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/10964338">Coordination of Machine Learning and Current Modulation for DC Series Arc Fault Detection and Extinguishing for Module-Level PV Systems</a>
@@ -167,7 +207,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/JESTPE.2025.3558129">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/10963972">DC Series Arc Fault Detection Capability With Non-Inverting Buck–Boost Converter for Module-Level Power Electronics Applications</a>
@@ -178,7 +218,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/ACCESS.2025.3552028">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/10929009">DC Series Arc Fault Detection and Extinguishing With Modulation Algorithm of Non-Inverting Buck-Boost Converter for PV Applications</a>
@@ -189,7 +229,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/ACCESS.2025.3545457">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/10902398">DC Series Arc Fault Detection Capability Using Auxiliary Filter for Module-Level PV Systems</a>
@@ -200,7 +240,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/TEC.2025.3538704">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/10874213">DC Series Arc Fault Detection Capability With Frequency Spectrum Analysis Using LCL-Type Boost Converter for PV Applications</a>
@@ -211,7 +251,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/TPEL.2024.3436026">
         <time class="paper-year" datetime="2024">2024</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/10616253">DC Series Arc Fault Detection Method With Resonant Filter Design for PV Systems</a>
@@ -243,7 +283,7 @@
           <p class="venue"><strong>IEEE Energy Conversion Congress and Exposition (ECCE)</strong><span class="conference-status">Poster presentation</span></p>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.1109/APEC51134.2026.11517056">
         <time class="paper-year" datetime="2026">2026</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11517056">Design of Slew Rate Controlled Power Modulation for DC Series Arc Fault Extinguishing in PV Systems</a>
@@ -251,7 +291,7 @@
           <p class="venue"><strong>2026 IEEE Applied Power Electronics Conference and Exposition (APEC)</strong><span>pp. 1616–1621</span><a href="https://doi.org/10.1109/APEC51134.2026.11517056" aria-label="DOI for Design of Slew Rate Controlled Power Modulation for DC Series Arc Fault Extinguishing in PV Systems">DOI ↗</a><a href="https://apec2026.eventscribe.net/fsPopup.asp?Mode=sessioninfo&amp;PresentationID=1738299">Technical lecture ↗</a></p>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.23919/ICEMS66262.2025.11316971">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://ieeexplore.ieee.org/document/11316971">Design methodology of power level modulation for DC series arc fault detection and extinguishing</a>
@@ -311,7 +351,7 @@
       <h2 id="korean-heading">Korean Journals</h2>
       <p class="metrics-note">2025 <a href="https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?from=sereDetail&amp;sereId=000449">Korea Citation Index (KCI)</a> · Electrical Engineering.</p>
       <ul class="papers" aria-label="Korean journal papers" role="list">
-      <li class="paper">
+      <li class="paper" id="paper-10.6113/TKPE.2025.30.5.426">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12414587" lang="ko">On-Device AI를 활용한 실시간 DC 직렬 아크 고장 검출</a>
@@ -322,7 +362,7 @@
           </a>
         </div>
       </li>
-      <li class="paper">
+      <li class="paper" id="paper-10.6113/TKPE.2025.30.5.414">
         <time class="paper-year" datetime="2025">2025</time>
         <div>
           <a class="paper-title" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12414586" lang="ko">전력변환장치 기반 전력선 통신 보안을 위한 AES-128 암호화 시스템 구현</a>

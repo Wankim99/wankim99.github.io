@@ -47,6 +47,17 @@ h1, h2, h3, h4, p { margin: 0; }
 
 .section { border-top: 1px solid var(--line); padding-block: clamp(2.65rem, 6vw, 4rem); }
 .section h2 { font: 500 clamp(2.4rem, 5vw, 3.35rem)/1.05 var(--serif); letter-spacing: -.05em; }
+.research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.25rem); margin-top: 1.45rem; }
+.research-card { display: flex; min-width: 0; flex-direction: column; gap: .65rem; padding: 1rem; border: 1px solid var(--line); border-radius: .4rem; }
+.research-card h3 { font: 600 1.32rem/1.18 var(--serif); }
+.research-figure { margin: 0; }
+.research-image-link { display: grid; place-items: center; min-width: 0; height: clamp(8rem, 15vw, 12.5rem); border: 1px solid var(--line); border-radius: .25rem; background: var(--white); cursor: zoom-in; }
+.research-image-link:hover { border-color: var(--accent); }
+.research-figure img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; padding: .3rem; }
+.research-figure figcaption { margin-top: .3rem; color: var(--muted); font-size: .73rem; line-height: 1.4; }
+.research-summary { font-size: .92rem; line-height: 1.55; }
+.research-paper { margin-top: auto; padding-top: .15rem; font-size: .81rem; line-height: 1.4; }
+.research-paper a { font-weight: 650; }
 .metrics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2.25rem); }
 .metric-card { --plot-height: 7.3rem; --chart-color: #2c7465; min-width: 0; margin: 0; padding: 1.1rem 1.18rem .95rem; border: 1px solid var(--line); border-radius: .4rem; }
 #citation-metrics { --chart-color: #355f7b; }
@@ -124,6 +135,9 @@ h1, h2, h3, h4, p { margin: 0; }
   .profile-card { grid-area: 1 / 2; }
   .profile-actions { margin-top: .65rem; gap: .35rem; }
   .profile-actions a { width: 2.2rem; height: 2.2rem; font-size: .78rem; }
+  .research-grid { grid-template-columns: minmax(0, 1fr); }
+  .research-image-link { height: auto; }
+  .research-figure img { height: auto; }
   .metrics-grid { grid-template-columns: 1fr; }
   .paper { grid-template-columns: minmax(2.7rem, auto) minmax(0, 1fr); gap: .65rem; }
   .conference-gallery { grid-template-columns: minmax(0, 1fr); max-width: 32rem; }
